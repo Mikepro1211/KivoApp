@@ -73,7 +73,7 @@ export default function Register({ navigation }) {
               onPress={() => {
                 // Aquí iría la lógica de registro
                 console.log("Registrando usuario...");
-                navigation.navigate("menu");
+                navigation.navigate("Landing");
               }}
             >
               <Text style={styles.buttonText}>Registrarse</Text>

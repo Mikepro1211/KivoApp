@@ -123,7 +123,7 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
     fontSize: 24,
     margin: 10,
-    color: "Color.DarkText",
+    color: Color.DarkText,
   },
   subtitulo: {
     fontFamily: "Poppins_400Regular",
