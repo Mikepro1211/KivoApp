@@ -15,6 +15,7 @@ import { CustomerTextInput } from  "../Components/TextInput"
 
 export default function Register({ navigation }) {
   // Configuración del Header
+  
   useLayoutEffect(() => {
     navigation.setOptions({
       headerStyle: {
